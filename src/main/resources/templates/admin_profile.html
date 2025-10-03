@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="www.thymeleaf.org"
+	th:replace="base::Layout(~{::section})">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<section class="text-center">
+		<h1> Admin profile page</h1>
+        <h5>Name : [[${user.name}]]</h5>
+        <h5>email : [[${user.email}]]</h5>
+        <h5>MobileNo : [[${user.mobileNo}]]</h5>
+        <h5>Role : [[${user.role}]]</h5>
+        <a href="/logout"> Logout</a>
+	</section>
+</body>
+</html>
